@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005436-A9BA-CycleLengthSetCountHasDivergentNormalizedRatio",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8ebe7f7dd120a1276c464e80b0f0ee5cfcefb9d7765965227f2e17c1dc487979",
+      "source": {
+        "revision": "98153e9483e429e51fb465d7cb4bd90d3c26442a",
+        "path": "README.md",
+        "sha256": "993b0e3935791f20706a5843d097e5e91acd02db80095c372c8fc7b597c3dd93",
+        "authors": [
+          "Paul Erdős",
+          "Ralph Faudree"
+        ],
+        "locator": "Erdős Problem 84, second assertion in the problem statement, on divergence to positive infinity.",
+        "prior_credit": "Erdős and Faudree posed the conjecture. Faudree constructed many distinct cycle-length sets for even vertex counts, as described by Nenadov."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a graph $G$ on $n$ vertices, its cycle-length set consists of the integers $\\ell\\in\\{3,\\ldots,n\\}$ for which $G$ contains a cycle of length $\\ell$. Let $f(n)$ be the number of distinct cycle-length sets realized by graphs on exactly $n$ vertices.\n\nProve that $$\\lim_{n\\to\\infty}\\frac{f(n)}{2^{n/2}}=+\\infty.$$ The exponent $n/2$ is taken in the real numbers.",
+          "title": "Erdős–Faudree lower growth conjecture for cycle-length sets (Erdős Problem 84, part 2)",
+          "value": "This target asks for the count of realizable cycle-length sets to exceed every fixed multiple of the stated exponential scale for all sufficiently large vertex counts."
+        },
+        "zh": {
+          "statement": "设 $G$ 是一个有 $n$ 个顶点的图。其圈长集合由所有满足以下条件的整数 $\\ell\\in\\{3,\\ldots,n\\}$ 组成，即 $G$ 中存在长度为 $\\ell$ 的圈。令 $f(n)$ 为恰有 $n$ 个顶点的图所能实现的不同圈长集合的个数。\n\n证明 $$\\lim_{n\\to\\infty}\\frac{f(n)}{2^{n/2}}=+\\infty.$$ 指数 $n/2$ 按实数除法计算。",
+          "title": "圈长集合数量的 Erdős–Faudree 渐近下界猜想（Erdős 第 84 题第二问）",
+          "value": "这一目标要求顶点数充分大时，可实现圈长集合的数量始终超过给定指数尺度的任意固定倍数。"
+        }
+      }
+    }
+  }
 }
